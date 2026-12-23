@@ -1,0 +1,254 @@
+ID_Korpus,Label_Manusia,Kode_Manusia,Campuran_Manusia,Catatan_Manusia
+KOR-0015,NETRAL,T2,ya,"Opini membahas potensi mengikis peran guru dan interaksi sosial, lalu menawarkan sinergi guru dan AI; dua sisi sebanding."
+KOR-0020,POSITIF,P1,ya,Pelatihan pemanfaatan AI bagi guru SMAN 7 Padang; keterbatasan dan etika AI dibahas satu bagian sebagai pendamping.
+KOR-0032,NEGATIF,N3,tidak,Larangan AI instan bagi siswa SD-SMA dan alasan menghindari penurunan kognisi menjadi inti.
+KOR-0037,NEGATIF,N2,ya,"Ragu N2/T3: judul dan pembuka menonjolkan kekhawatiran kecurangan, sedangkan isi banyak melaporkan hasil uji dan potensi ChatGPT."
+KOR-0039,POSITIF,P3,tidak,Peluncuran fitur Study Mode ChatGPT beserta manfaatnya bagi pelajar.
+KOR-0042,POSITIF,P2,ya,"Judul mengangkat kekhawatiran guru, tetapi isi didominasi jawaban Altman bahwa AI berdampak positif bagi siswa."
+KOR-0043,NEGATIF,N4,tidak,"Ragu N4/T3: penutupan alat deteksi OpenAI; artikel menonjolkan kegagalan deteksi, kekhawatiran guru, dan misinformasi."
+KOR-0052,NEGATIF,N1,ya,"Judul mengajak bijak, isi menekankan mahasiswa terlalu bergantung dan melemahnya berpikir; AI tetap diperbolehkan sebagai referensi."
+KOR-0054,POSITIF,P1,tidak,"Pelatihan dan sertifikasi Gemini bagi siswa menjadi inti artikel, dengan penekanan pada literasi, keterampilan, dan etika penggunaan AI."
+KOR-0057,NETRAL,T2,ya,"Pembuka bernada waspada, tetapi manfaat sebagai mitra belajar dan risiko ketergantungan dibahas dengan porsi sebanding."
+KOR-0058,NEGATIF,N3,tidak,Larangan ChatGPT bagi siswa SD-SMA beserta alasan brain rot dan cognitive debt ditonjolkan.
+KOR-0059,POSITIF,P3,tidak,"Peluncuran robot guru AI Iris disajikan sebagai terobosan pendidikan, sebagian besar lewat narasi pengembang."
+KOR-0060,NEGATIF,N3,tidak,Moratorium AI generatif di sekolah New York beserta rincian dampaknya pada anak menjadi inti.
+KOR-0087,POSITIF,P2,tidak,Uraian manfaat ChatGPT bagi guru. Teks terpotong.
+KOR-0096,NETRAL,T3,tidak,Laporan data penggunaan ChatGPT untuk belajar. Teks terpotong (berbayar).
+KOR-0102,POSITIF,P1,ya,Literasi AI disajikan sebagai bekal penting; kekhawatiran kecurangan dijawab dengan temuan positif. Teks terpotong (berbayar).
+KOR-0117,POSITIF,P1,ya,"Penyuluhan penggunaan ChatGPT secara bijak bagi siswa SMA; manfaat mendominasi, risiko ketergantungan disebut sebagai batasan."
+KOR-0118,NETRAL,T3,tidak,Laporan hasil survei Ofcom dan McGraw Hill; isi bercampur dengan berita lain tentang media sosial dan buku AI.
+KOR-0125,NETRAL,T3,tidak,Liputan agenda KPPTI 2026; AI hanya disebut sekilas.
+KOR-0144,NEGATIF,N2,ya,"Sosialisasi antiplagiasi terkait ChatGPT; integritas akademik menjadi inti, manfaat AI disebut sekilas."
+KOR-0152,POSITIF,P3,tidak,Kelas tanpa guru berbasis AI disajikan sebagai inovasi yang merevolusi pendidikan. Teks pendek.
+KOR-0153,NETRAL,T3,tidak,"Ragu T3/N2: pengenalan aplikasi pendeteksi tulisan AI, tanpa penilaian eksplisit terhadap AI dalam pendidikan. Teks terpotong."
+KOR-0157,POSITIF,P3,ya,Peluncuran ChatGPT for Teens dipresentasikan sebagai inovasi pendidikan yang aman dan mendukung pembelajaran interaktif. Risiko remaja dan plagiarisme disebut sebagai konteks yang hendak diatasi.
+KOR-0160,NEGATIF,N1,ya,Dosen berhenti mengajar karena AI menghambat berpikir kritis mahasiswa; manfaat perbaikan tata bahasa hanya disebut sekilas.
+KOR-0168,POSITIF,P4,ya,"Dibuka dengan kasus kecurangan Simak UI, tetapi mayoritas isi berupa pengenalan fitur dan cara memakai StudyX."
+KOR-0170,NEGATIF,N2,ya,"Tips merancang soal yang sulit diakali AI; fokus pada kecurangan dan integritas, meski penutup menolak pelarangan total."
+KOR-0172,NEGATIF,N4,tidak,"Ragu N4/T3: topiknya alat pendeteksi AI, bukan AI sebagai alat belajar. Penekanan pada ketidakakuratan dan kerugian salah deteksi."
+KOR-0178,NEGATIF,N2,ya,"Fokus artikel adalah mengenali skripsi yang dibuat dengan ChatGPT dan teguran terhadap mahasiswa yang menyalin hasil AI. Penggunaan untuk mencari inspirasi diperbolehkan, tetapi integritas karya menjadi penekanan."
+KOR-0181,POSITIF,P4,tidak,Artikel berupa panduan lima alat AI dan cara penggunaannya untuk membantu guru membuat bahan ajar dan materi pembelajaran.
+KOR-0182,POSITIF,P3,tidak,"Prestasi siswa mengembangkan aplikasi generative AI, disajikan membanggakan."
+KOR-0183,POSITIF,P2,tidak,Cerita siswa dan dosen tentang manfaat asisten AI untuk belajar.
+KOR-0194,NEGATIF,N2,tidak,Studi jawaban ujian buatan AI yang tidak terdeteksi dosen; fokus pada kecurangan dan integritas akademik.
+KOR-0196,NEGATIF,N1,tidak,Reportase kritis tentang ketergantungan mahasiswa pada prompting dan cognitive debt.
+KOR-0197,NEGATIF,N1,tidak,"Reportase kritis tentang glorifikasi AI, ketergantungan, dan tumpulnya berpikir kritis."
+KOR-0198,NETRAL,T2,ya,"Artikel menyoroti ketidaksiapan guru dan risiko AI, sekaligus manfaat pembelajaran berbasis AI serta perlunya literasi dan integrasi AI dalam pendidikan."
+KOR-0202,NETRAL,T1,tidak,"Artikel menjelaskan panduan resmi penggunaan GenAI di perguruan tinggi dan ketentuan etisnya secara informatif, tanpa sikap dominan mendukung atau menolak AI."
+KOR-0212,NEGATIF,N2,tidak,Kasus tuduhan plagiarisme akibat ChatGPT dan penahanan ijazah; penyalahgunaan AI dan integritas akademik menjadi inti.
+KOR-0216,POSITIF,P2,ya,"Ragu P2/T2: manfaat dan risiko dibahas panjang, tetapi judul dan kesimpulan mengajak kampus memanfaatkan gelombang AI."
+KOR-0218,NETRAL,T2,ya,"Ragu T2/P3: judul menonjolkan tantangan orang tua, sedangkan isi banyak memaparkan manfaat dan fitur perlindungan dari OpenAI."
+KOR-0222,POSITIF,P2,ya,Opini mengajak akademisi berdamai dengan AI dan meluruskan kesalahpahaman; soal etika dan integritas dibahas sebagai syarat.
+KOR-0224,POSITIF,P1,ya,Ragu P1/T2: opini mendorong kampus mengintegrasikan literasi AI ke semua bidang; risiko tergantikannya pekerjaan menjadi alasan adaptasi.
+KOR-0231,POSITIF,P2,ya,"Ragu P2/T2: judul menyoroti tantangan, tetapi tantangannya soal kesiapan siswa, guru, dan regulasi; AI sendiri dinilai baik bagi mutu pendidikan."
+KOR-0236,POSITIF,P2,ya,"Judul bertanya; pro-kontra disebut, tetapi kutipan ahli tentang manfaat ChatGPT untuk penelitian mendominasi."
+KOR-0242,NEGATIF,N1,ya,Judul dan hasil studi menonjolkan turunnya kinerja akademik dan memori; manfaat AI disebut singkat.
+KOR-0244,NEGATIF,N4,tidak,"Kasus dosen memakai ChatGPT untuk materi kuliah hingga diprotes mahasiswa, ditambah keluhan dampak negatif AI pada kemampuan siswa."
+KOR-0246,POSITIF,P3,tidak,Peluncuran NotebookLM Plus beserta manfaatnya untuk belajar dan mengajar.
+KOR-0257,POSITIF,P2,ya,Ajakan jangan anti-ChatGPT dan manfaat personalisasi mendominasi; risiko privasi disebut singkat.
+KOR-0260,POSITIF,P3,tidak,"Pembukaan program studi guru AI di China, disajikan menjanjikan."
+KOR-0293,NEGATIF,N3,tidak,"Pembatasan AI instan bagi siswa SD-SMA dan alasannya (brain rot, cognitive debt) menjadi inti."
+KOR-0295,NETRAL,T3,tidak,"Ragu T3/N4: laporan peristiwa bisnis Chegg yang terdampak ChatGPT, tanpa penilaian jelas terhadap AI dalam pendidikan."
+KOR-0297,NEGATIF,N4,ya,"Judul dan pembuka memerinci dampak negatif AI (interaksi berkurang, bias, akurasi); bagian akhir memaparkan aplikasi AI untuk pembelajaran."
+KOR-0306,POSITIF,P4,tidak,"Artikel berupa daftar rekomendasi aplikasi AI untuk membantu pengguna belajar dan menyelesaikan soal matematika, sehingga berfungsi sebagai panduan pemanfaatan AI."
+KOR-0381,NEGATIF,N1,ya,Artikel mengangkat kekhawatiran bahwa ChatGPT mendorong cara berpikir instan dan menawarkan ujian konvensional untuk memeriksa pemahaman mandiri. Penggunaan AI tetap diakui boleh dengan analisis.
+KOR-0397,NETRAL,T2,ya,"Artikel membahas manfaat AI dan teknologi pendidikan sekaligus risiko kecurangan, ketergantungan, serta dampak negatif; kedua sisi hadir secara nyata."
+KOR-0398,POSITIF,P2,ya,"Artikel menonjolkan manfaat ChatGPT sebagai teman belajar, tutor interaktif, dan sarana meningkatkan pemahaman. Risiko jalan pintas disebut, tetapi arah utama mendukung penggunaan terpandu."
+KOR-0405,NEGATIF,N3,tidak,Artikel menonjolkan pembatasan chatbot AI bagi siswa SD hingga SMA dan alasan perlindungan perkembangan kognitif anak.
+KOR-0417,POSITIF,P1,tidak,Generative AI dijadikan keterampilan wajib mahasiswa dan didukung kolaborasi IBM; seluruh narasi mendukung.
+KOR-0425,POSITIF,P1,ya,"Program literasi AI bagi siswa SMP; ancaman deepfake dan penipuan menjadi materi, sedangkan programnya dinilai positif."
+KOR-0474,POSITIF,P1,ya,Opini mendorong peningkatan literasi AI di kampus dan merinci manfaatnya; kekhawatiran kecurangan disebut lalu ditepis.
+KOR-0492,NEGATIF,N1,ya,Kutipan dosen menekankan ketergantungan dan tumpulnya nalar mahasiswa; penghematan waktu disebut sekilas.
+KOR-0510,NETRAL,T2,ya,"AI disebut alat bantu yang perlu diadopsi, tetapi risiko ketergantungan dan batas perannya juga banyak dibahas; sebagian isi tentang Bahasa Inggris wajib."
+KOR-0525,NEGATIF,N2,tidak,Tulisan tentang integritas akademik di era digital; AI disebut sekilas sebagai tantangan kejujuran. Teks terpotong.
+KOR-1107,POSITIF,P1,tidak,Pelatihan literasi AI bagi guru dan siswa Sumbar; seluruh kutipan mendukung.
+KOR-1118,POSITIF,P3,tidak,"Apresiasi inovasi guru, termasuk asisten belajar AI AMIRA; sebagian isi tentang inovasi non-AI."
+KOR-1128,NETRAL,T2,ya,"Ragu T2/N4: laporan memperingatkan ketidaksiapan sekolah dan risiko AI, tetapi rekomendasinya mendorong adopsi yang terarah."
+KOR-1129,POSITIF,P1,tidak,Kurikulum literasi dan etika AI dari MIT disajikan sebagai bekal positif bagi siswa.
+KOR-1139,POSITIF,P3,tidak,Pengembangan SDN Adisutjipto 2 sebagai sekolah model pembelajaran AI dan koding disajikan sebagai inisiatif pendidikan yang didukung dan diarahkan pada penguatan kompetensi siswa.
+KOR-1142,NETRAL,T1,tidak,"Melaporkan delapan prinsip rekomendasi kebijakan AI dari Cambridge, tanpa sikap dominan mendukung atau menolak AI."
+KOR-1146,NETRAL,T2,ya,Pembuka menyebut AI pedang bermata dua dengan manfaat dan risiko; sisanya berupa pesan motivasi 4C.
+KOR-1155,POSITIF,P1,tidak,"Artikel mendorong AI masuk kurikulum farmasi dan pelatihan apoteker; tantangannya soal kesiapan kampus, bukan dampak buruk AI."
+KOR-1166,NETRAL,T2,ya,"Judul menonjolkan larangan dosen ITB, sedangkan isi menunjukkan ITB terbuka pada ChatGPT; judul dan isi bertentangan."
+KOR-1173,NETRAL,T2,ya,"Ragu T2/P2: esai menolak kepanikan soal ChatGPT, tetapi juga menekankan kelemahannya (tidak paham dan tidak peduli kebenaran)."
+KOR-1194,NEGATIF,N2,tidak,"Kecurangan ujian memakai ChatGPT menjadi inti; konteksnya seleksi pegawai negeri di India, bukan sekolah atau kampus."
+KOR-1200,POSITIF,P2,ya,Kutipan Altman yang mengajak merangkul AI di pendidikan mendominasi; kekhawatiran guru dan larangan awal disebut singkat.
+KOR-1218,NETRAL,T2,ya,Esai membahas manfaat dan dampak buruk ChatGPT bagi mahasiswa dengan porsi sebanding.
+KOR-1219,POSITIF,P4,tidak,"Panduan memakai ChatGPT untuk tugas sekolah, disajikan menguntungkan. Teks tampak terpotong."
+KOR-1226,POSITIF,P3,tidak,"Peluncuran chatbot AI Asterbot sebagai konselor pendidikan, disajikan menguntungkan bagi siswa."
+KOR-1227,POSITIF,P4,ya,Tips memakai ChatGPT sebagai mitra belajar mendominasi; kekhawatiran menyontek menjadi latar. Teks terpotong setelah strategi pertama.
+KOR-1232,POSITIF,P3,tidak,Chatbot AI sebagai pendamping kepala sekolah di Inggris disajikan sebagai langkah besar menuju masa depan.
+KOR-1251,POSITIF,P1,tidak,"Peluncuran program pelatihan AI bagi guru dan murid SMK, disajikan mendukung."
+KOR-1268,POSITIF,P2,tidak,Kutipan Kemendikbudristek menonjolkan efisiensi dan pentingnya integrasi AI dalam pembelajaran.
+KOR-1275,POSITIF,P1,tidak,Pelatihan guru menyusun modul ajar dengan ChatGPT; hasil survei dan testimoni positif.
+KOR-1277,POSITIF,P4,tidak,Panduan mencari judul skripsi dengan ChatGPT beserta contoh prompt.
+KOR-1286,NETRAL,T2,ya,Berita prestasi lomba; bagian yang menilai AI menyebutnya pedang bermata dua dengan manfaat dan risiko seimbang.
+KOR-1298,NEGATIF,N2,tidak,Watermark ChatGPT untuk mencegah siswa curang; kecurangan menjadi bingkai utama.
+KOR-1306,NEGATIF,N4,ya,"Judul dan isi menekankan risiko AI bagi mahasiswa (kebocoran data, kesehatan mental, keaslian karya); kemudahan AI hanya di pembuka."
+KOR-1321,NEGATIF,N2,tidak,Dugaan buku hasil salin-tempel ChatGPT dan kritik dosen; fokus pada keaslian karya.
+KOR-1336,POSITIF,P2,ya,Potensi AI dan tiga kisah guru yang berhasil memanfaatkannya mendominasi; tantangan ketergantungan hanya satu kalimat.
+KOR-1346,POSITIF,P4,tidak,Rekomendasi lima alat AI dan cara memakainya untuk menyusun RPP.
+KOR-1347,POSITIF,P1,tidak,Pelatihan pemanfaatan AI bagi siswa SMA di Tuban; seluruh sambutan mendorong penguasaan AI.
+KOR-1362,POSITIF,P1,tidak,"Ragu P1/T1: kerja sama pelatihan guru mapel coding dan AI; kutipan menteri mendukung, disertai pesan etika."
+KOR-1379,NEGATIF,N1,ya,Judul dan mayoritas kutipan menyoroti ketergantungan serta turunnya daya kritis; efisiensi AI disebut singkat.
+KOR-1381,POSITIF,P2,ya,Opini mendukung AI untuk personalisasi belajar berbasis kecerdasan majemuk; bias dan kesiapan SDM disebut singkat.
+KOR-1384,NETRAL,T1,tidak,Melaporkan rencana mata pelajaran pilihan coding dan AI tanpa penilaian yang menonjol.
+KOR-1395,NETRAL,T1,ya,Melaporkan Peraturan Rektor UNRI tentang penggunaan AI; potensi dan risiko sama-sama disebut sebagai latar aturan.
+KOR-1397,NETRAL,T1,ya,Rangkuman pernyataan menteri tentang kurikulum AI dan koding; memuat subbagian kelebihan dan kelemahan AI secara berimbang.
+KOR-1401,NETRAL,T2,ya,"Ragu T2/P4: panduan batas penggunaan AI; AI diterima sebagai alat bantu, tetapi pesan pembatasan sama kuat."
+KOR-1408,NETRAL,T1,tidak,"Ragu T1/P1: melaporkan rencana dan kesiapan mapel koding dan AI di Papua; ada sambutan baik, tetapi isi dominan soal persiapan."
+KOR-1412,POSITIF,P3,tidak,"Peluncuran program STEM dan AI untuk 10 juta siswa, disajikan mendukung; AI menjadi salah satu komponen."
+KOR-1436,POSITIF,P3,tidak,Mahasiswa Papua menciptakan AI Polinef; disajikan sebagai prestasi dan inovasi.
+KOR-1448,NETRAL,T1,tidak,"Menjelaskan isi Permendikdasmen 13/2025 tentang kokurikuler, koding, dan AI tanpa penilaian yang menonjol."
+KOR-1474,POSITIF,P3,tidak,Program gratis Google AI Pro bagi mahasiswa disajikan sebagai kabar baik beserta syaratnya.
+KOR-1525,POSITIF,P1,tidak,"Pelatihan AI 25.000 guru Sumsel yang memecahkan rekor, disajikan sebagai kebanggaan."
+KOR-1542,NETRAL,T2,ya,"Judul memuat pujian dan peringatan sekaligus; ChatGPT dipuji untuk belajar, bahaya AI (hoaks, manipulasi video) juga ditekankan."
+KOR-1546,POSITIF,P3,tidak,Program Madrasah Go Digital berbasis AI disajikan mendukung; mitigasi risiko digital disebut singkat.
+KOR-1566,POSITIF,P1,tidak,Pelatihan AI generatif bagi siswa SMK untuk desain grafis; kutipan seluruhnya mendukung.
+KOR-1568,POSITIF,P1,tidak,Artikel menjelaskan penambahan koding dan AI sebagai mata pelajaran pilihan dalam kurikulum madrasah dan menekankan kebutuhan membekali siswa sejak dini.
+KOR-1641,NEGATIF,N1,tidak,"Film dan narasumber diposisikan sebagai kritik terhadap AI yang menggantikan proses berpikir, dengan penekanan pada risiko kehilangan kemampuan berpikir dan esensi belajar."
+KOR-1642,NEGATIF,N1,tidak,Film diposisikan sebagai kritik terhadap AI yang menghilangkan proses berpikir dan menimbulkan kesenjangan belajar.
+KOR-1659,NEGATIF,N1,tidak,Judul dan mayoritas kutipan menyoroti bahaya AI bagi kemampuan berpikir pelajar.
+KOR-1660,NEGATIF,N1,ya,"Judul berupa data, tetapi pembuka dan isi menyoroti turunnya berpikir kritis serta ketergantungan; anjuran pemanfaatan bijak disebut singkat."
+KOR-1672,NETRAL,T2,ya,Pandangan mahasiswa yang mendukung dan dosen yang mengingatkan batas etika disajikan berimbang.
+KOR-1678,POSITIF,P3,ya,"Ekosistem dan program AI pendidikan BINUS menjadi fokus utama; kekhawatiran tentang ketergantungan disebut sebagai konteks, tetapi arah artikel mendukung inisiatif tersebut."
+KOR-1692,POSITIF,P2,ya,Ajakan Gibran agar pelajar dan guru menguasai AI beserta manfaatnya mendominasi; etika dan daya kritis sebagai pengingat.
+KOR-1721,NEGATIF,N3,ya,Opini mendukung pembatasan AI di Norwegia karena mengikis kemampuan berpikir; penolakan total terhadap AI tidak dianjurkan.
+KOR-1736,NETRAL,T3,tidak,Berita kerja sama pendidikan Indonesia-Thailand; pelatihan AI hanya disebut sekilas.
+KOR-1744,NETRAL,T2,ya,Film menekankan guru tak tergantikan sekaligus AI sebagai mitra belajar; peluang dan bahaya salah paham disajikan berimbang.
+KOR-1772,NETRAL,T3,tidak,"Laporan hasil eksperimen ChatGPT mengerjakan ujian Universitas Tokyo, tanpa sikap dominan soal penggunaannya dalam pendidikan."
+KOR-1799,NETRAL,T2,ya,"Ragu T2/P1: judul dan pembuka memperingatkan halusinasi AI, sedangkan isi mempromosikan pelatihan menulis dengan AI. Artikel bersifat promosi."
+KOR-1809,NEGATIF,N3,tidak,Larangan AI bagi siswa TK-SMP New York dan alasan wali kota ditonjolkan.
+KOR-1811,NETRAL,T1,tidak,"Melaporkan posisi Kemendikdasmen yang mengatur, bukan melarang, AI serta perbandingannya dengan New York."
+KOR-1816,NEGATIF,N3,tidak,Larangan AI bagi siswa New York beserta alasannya ditonjolkan; pengecualian AI terbatas dan kelas literasi turut dilaporkan.
+KOR-1826,NETRAL,T2,ya,Ragu T2/P2: film disebut menampilkan AI sebagai mitra belajar sekaligus menegaskan guru tak tergantikan; sebagian besar isi promosi film.
+KOR-1831,POSITIF,P1,tidak,"Program sertifikasi membekali siswa dengan pengetahuan dasar, keterampilan, dan etika pemanfaatan AI untuk pembelajaran."
+KOR-1867,POSITIF,P1,tidak,Pelatihan AI dan coding bagi guru; seluruh kutipan pejabat dan PGRI mendukung.
+KOR-1880,NEGATIF,N4,tidak,Ragu N4/T3: sinopsis film yang menonjolkan kesenjangan akses akibat AI di sekolah. Teks terpotong.
+KOR-1883,POSITIF,P4,tidak,Daftar rekomendasi alat AI dan cara memakainya untuk belajar.
+KOR-1894,NEGATIF,N1,tidak,"Isi artikel didominasi laporan dampak buruk penggunaan AI di sekolah, terutama penurunan kemampuan berpikir kritis, prestasi akademik, dan ketergantungan emosional."
+KOR-1928,NETRAL,T2,ya,"Artikel menguraikan risiko penyerahan tugas kepada AI dan melemahnya proses berpikir, tetapi juga menjelaskan manfaat AI sebagai tutor bila digunakan secara tepat."
+KOR-1953,POSITIF,P1,ya,"Kegiatan bootcamp membekali mahasiswa dengan kompetensi akademik dan digital termasuk pemanfaatan AI. Integritas dan berpikir kritis menjadi penekanan pendamping, bukan penolakan terhadap AI."
+KOR-1974,POSITIF,P1,tidak,"Pelatihan dan kompetisi AI bagi guru Jawa Timur untuk konten sejarah dan budaya, disajikan mendukung."
+KOR-1997,NETRAL,T1,tidak,"Ragu T1/N1: melaporkan agenda dan kerangka tata kelola AI kampus. Risiko dehumanisasi disebut sebagai alasan pengaturan, tetapi separuh isi berupa klaster konferensi."
+KOR-2003,POSITIF,P1,tidak,"Persiapan guru madrasah mengikuti pelatihan AI Gemini Academy, disajikan sebagai langkah maju."
+KOR-2026,NEGATIF,N1,ya,Judul dan mayoritas isi menyoroti salin-tempel AI serta turunnya daya kritis dan skor PISA; manfaat AI hanya di bagian akhir.
+KOR-2031,NETRAL,T3,tidak,Fokus pada kualitas guru dan program BPK Penabur; AI hanya menjadi konteks tanpa penilaian dominan.
+KOR-2035,NEGATIF,N1,ya,"Opini mengakui manfaat AI, tetapi menekankan halusinasi, ketergantungan, dan melemahnya berpikir kritis."
+KOR-2040,NETRAL,T2,ya,"Ragu T2/N4: opini menekankan guru tidak tergantikan AI, tetapi juga mengakui manfaat AI dan mengajak guru menguasainya."
+KOR-2043,NEGATIF,N1,ya,Opini guru menekankan risiko cognitive offloading dan dangkalnya pemahaman; peran AI sebagai alat bantu diakui.
+KOR-2046,NEGATIF,N2,tidak,Kasus kecurangan ujian menggunakan AI menjadi fokus utama dan mendorong kekhawatiran serta penguatan pengawasan menjelang ujian masuk perguruan tinggi.
+KOR-2052,POSITIF,P1,tidak,"Workshop AI bagi mahasiswa UIN Alauddin, disajikan sebagai peningkatan kompetensi."
+KOR-2067,POSITIF,P1,tidak,Program literasi AI gratis Day of AI untuk siswa TK-SMA disajikan sebagai bekal penting; etika dan bias menjadi materi belajar.
+KOR-2075,POSITIF,P1,tidak,"Workshop kepemimpinan sekolah, TaRL, dan AI generatif; AI hanya satu dari tiga materi dan disajikan mendukung."
+KOR-2078,POSITIF,P1,tidak,"Pelatihan Gemini AI bagi guru dan siswa, disajikan mendukung; etika disebut sebagai materi."
+KOR-2242,NEGATIF,N4,ya,"Kontroversi headband AI di sekolah China; kekhawatiran privasi mendominasi, pembelaan pengembang disebut singkat."
+KOR-2262,POSITIF,P3,tidak,Peluncuran aplikasi ngaji.ai disajikan sebagai solusi belajar Al-Qur'an; AI ditegaskan sebagai pelengkap guru.
+KOR-2282,NETRAL,T2,ya,Peluang dan risiko ketergantungan disajikan berimbang dalam sosialisasi aturan AI kampus. Teks terpotong.
+KOR-2293,NEGATIF,N2,tidak,Pengamat menyamakan penggunaan AI dalam ujian dengan joki; kecurangan menjadi inti.
+KOR-2294,NETRAL,T2,ya,Opini memuat manfaat akses informasi dan risiko ketergantungan dengan porsi sebanding.
+KOR-2302,POSITIF,P2,tidak,"Penerapan teknologi AI di sekolah China digambarkan membantu guru, personalisasi, dan mutu pendidikan."
+KOR-2306,POSITIF,P3,tidak,Uji coba asisten guru berbasis AI di Italia disajikan menjanjikan; contoh negara lain ikut memperkuat arah mendukung.
+KOR-2330,NETRAL,T1,tidak,"Melaporkan rencana mapel AI dan coding sebagai pilihan sesuai arahan Wapres, tanpa penilaian terhadap AI yang menonjol."
+KOR-2341,POSITIF,P1,tidak,Pelatihan guru memanfaatkan AI; pemaparan manfaat dan testimoni positif mendominasi.
+KOR-2373,POSITIF,P1,tidak,Fokus pada program beasiswa pelatihan talenta AI bagi mahasiswa dan dosen; seluruh kutipan mendukung.
+KOR-2378,POSITIF,P3,tidak,"Kompetisi inovasi AI bagi siswa SMK, dengan kutipan yang mendukung pengembangan talenta AI."
+KOR-2389,POSITIF,P3,tidak,Peresmian perkuliahan berbasis AI disajikan sebagai inovasi. Teks terpotong.
+KOR-2394,NETRAL,T1,tidak,Rincian materi naskah akademik coding dan AI tanpa penilaian.
+KOR-2402,POSITIF,P2,tidak,"Ragu P2/T3: kebijakan China mengintegrasikan AI dalam pendidikan, dengan kutipan yang menonjolkan manfaat bagi guru dan siswa."
+KOR-2407,NETRAL,T2,ya,"Narasumber menyebut AI tak bisa ditolak dan membantu, sekaligus merinci kelemahannya; dua sisi sebanding."
+KOR-2413,NEGATIF,N4,tidak,"Kasus mahasiswa menyunting foto korban dengan AI hingga dikeluarkan; penyalahgunaan AI (deepfake), bukan AI untuk belajar."
+KOR-2417,NETRAL,T2,ya,"Ragu T2/N4: judul menimbang untung rugi; kritik kesiapan cukup banyak, tetapi temuan manfaat dan saran penerapan juga dibahas."
+KOR-2427,POSITIF,P1,tidak,Artikel menonjolkan integrasi AI ke kurikulum lintas program studi dan pembekalan pemahaman AI bagi mahasiswa sebagai bagian dari transformasi pendidikan.
+KOR-2450,NETRAL,T2,ya,"Ragu T2/N2: opini menerima AI secara positif, tetapi menyoroti kesenjangan sekolah 3T dan kejujuran akademik dengan porsi sebanding."
+KOR-2465,POSITIF,P1,tidak,Pelatihan siswa memakai ChatGPT sebagai mitra latihan berbicara Bahasa Inggris; kutipan guru memuji manfaatnya.
+KOR-2479,POSITIF,P1,tidak,Program koding dan AI sejak PAUD di Kudus disajikan sebagai langkah inovatif dengan hasil positif.
+KOR-2492,NETRAL,T1,tidak,Melaporkan anggaran dan mekanisme program deep learning dan koding-AI; dukungan pejabat hanya di penutup.
+KOR-2505,POSITIF,P1,tidak,"Workshop guru belajar koding dan AI, disajikan mendukung; tantangan etika disebut sekilas."
+KOR-2506,NETRAL,T3,ya,Data survei penggunaan AI menjadi inti; pembuka menyebut manfaat dan risiko secara seimbang.
+KOR-2550,NETRAL,T3,tidak,"Laporan survei ketergantungan AI masyarakat umum, bukan khusus pendidikan."
+KOR-2581,NETRAL,T2,ya,"Judul mendorong santri membangun AI Qur'ani, tetapi isi banyak menekankan risiko AI bagi nalar dan adab; judul dan isi tidak searah."
+KOR-2606,NETRAL,T3,tidak,"Ragu T3/P2: judul bernada manfaat, tetapi isi terutama angka survei penggunaan AI mahasiswa hukum."
+KOR-2617,NETRAL,T2,ya,Ragu T2/N1: judul mempertanyakan bantu belajar atau malas berpikir; teks terpotong dan bagian yang tersedia memuat manfaat serta kekhawatiran.
+KOR-2624,NETRAL,T2,ya,"Paruh awal menampilkan motif positif kursus AI anak, paruh akhir memuat kekhawatiran P2G soal kesiapan dan dampak kognitif."
+KOR-2629,POSITIF,P2,ya,"Pemberitaan menekankan izin dan dukungan Unpad terhadap AI sebagai alat bantu akademik, disertai batasan integritas akademik."
+KOR-2649,POSITIF,P1,tidak,Dorongan Wapres agar santri menguasai AI dan robotik dalam konteks pelatihan; seluruh kutipan mendukung.
+KOR-2659,NETRAL,T1,tidak,"Artikel terutama melaporkan penandatanganan dan isi SKB tujuh menteri. Risiko penggunaan digital disebut sebagai alasan kebijakan, tetapi artikel tidak mengambil sikap evaluatif dominan terhadap AI."
+KOR-2664,POSITIF,P1,tidak,Ragu P1/T1: menteri menjamin mapel koding-AI aman dan mendukung pembelajaran; paruh akhir hanya melaporkan isi SKB dan PP Tunas.
+KOR-2672,POSITIF,P2,ya,Efisiensi dan konsistensi penilaian berbantuan AI mendominasi; kekhawatiran akurasi dari SMU dan SUSS hanya porsi kecil.
+KOR-2675,POSITIF,P3,tidak,Penetapan enam sekolah model koding dan AI disajikan sebagai capaian positif.
+KOR-2692,POSITIF,P2,tidak,Kisah siswa yang meraih nilai 100 dengan bantuan AI sebagai tutor; pesan untuk tetap memeriksa hasil AI disebut singkat.
+KOR-2695,NEGATIF,N1,tidak,Liputan menekankan hilangnya kemampuan berpikir mahasiswa akibat ketergantungan AI.
+KOR-2701,NEGATIF,N1,ya,Judul dan mayoritas isi mengkritik ketergantungan mahasiswa S2 pada AI; manfaat NotebookLM hanya di bagian akhir.
+KOR-2712,NETRAL,T2,ya,"Artikel menyajikan manfaat efisiensi AI dan kekhawatiran terhadap kreativitas serta daya kritis secara berimbang, dengan narasumber kampus menegaskan AI hanya alat bantu."
+KOR-2729,POSITIF,P3,tidak,"Pengenalan fitur AI diagnostik akademik Exzam.id, disajikan bermanfaat bagi guru dan siswa."
+KOR-2740,POSITIF,P3,tidak,"Peluncuran smart classroom berbasis AI melalui kerja sama perusahaan, disajikan menguntungkan."
+KOR-2773,NEGATIF,N4,ya,"Judul dan isi memerinci lima dampak negatif AI (regulasi, privasi, berpikir kritis, peran guru, ketimpangan); manfaat hanya di pembuka dan penutup."
+KOR-2789,POSITIF,P1,tidak,Pelatihan guru TK/PAUD membuat lagu dan video edukasi berbasis AI; testimoni peserta seluruhnya positif.
+KOR-2819,NEGATIF,N4,ya,"Kisah guru yang menolak penilaian dengan AI demi sisi manusiawi; efisiensi AI diakui, tetapi pesan dominannya ancaman pada peran guru."
+KOR-2834,POSITIF,P1,tidak,"Pelatihan guru menyusun modul ajar dengan AI; penekanan pada manfaat, disertai pesan validasi oleh guru."
+KOR-2835,POSITIF,P2,ya,Manfaat Canva dan AI bagi guru mendominasi; tantangan etika dan kemampuan digital disebut di akhir.
+KOR-2842,POSITIF,P1,ya,Pelatihan AI sebagai asisten belajar Bahasa Inggris dengan hasil positif; keterbatasan AI dibahas sebagai pembekalan.
+KOR-2847,NETRAL,T2,ya,"Ragu T2/P2: opini membahas tantangan (kesenjangan, plagiarisme, ketergantungan) dan peluang AI bagi pendidikan inklusif dengan porsi sebanding."
+KOR-2850,POSITIF,P4,tidak,Panduan langkah demi langkah membuat PPT dengan AI beserta daftar aplikasinya.
+KOR-2861,POSITIF,P3,tidak,"Prestasi siswa SMK di bidang AI dan ekosistem sekolah berbasis AI, disajikan membanggakan."
+KOR-2863,POSITIF,P1,tidak,"Pelatihan guru akuntansi memanfaatkan generative AI untuk karya ilmiah, disajikan mendukung."
+KOR-2878,POSITIF,P1,tidak,Workshop jurnalistik santri dengan ChatGPT sebagai alat bantu; peringatan agar tetap memeriksa fakta bersifat pendamping.
+KOR-2907,POSITIF,P1,tidak,Pelatihan guru PAUD membuat buku cerita dengan AI; disajikan mendukung dengan guru sebagai penentu.
+KOR-2929,POSITIF,P1,tidak,Ajakan agar mahasiswa menjadi pencipta karya berbasis AI; etika disebut sebagai pendamping.
+KOR-2939,POSITIF,P3,tidak,"Program CSR yang menghasilkan solusi AI karya siswa SMK, disajikan mendukung."
+KOR-2971,NEGATIF,N4,tidak,"Penanganan kasus foto vulgar hasil AI di SMP; penyalahgunaan AI, bukan AI untuk belajar."
+KOR-2980,NEGATIF,N4,ya,"Judul dan mayoritas isi menekankan bahaya deepfake, hoaks, dan penipuan; manfaat AI untuk belajar disebut singkat."
+KOR-2986,POSITIF,P3,tidak,"Pameran solusi AI untuk kelas dan layanan kesehatan, disajikan menguntungkan; hanya sebagian isi tentang pendidikan."
+KOR-2989,NEGATIF,N1,ya,"Artikel menekankan risiko ketergantungan dan penyerahan proses berpikir kepada AI; manfaat AI sebagai alat bantu disebut, tetapi pesan dominannya adalah menjaga kemampuan berpikir dan peran guru."
+KOR-2994,POSITIF,P1,tidak,Ajang guru yang mendorong penguasaan coding dan AI; sebagian isi berupa daftar juara.
+KOR-3001,NETRAL,T3,tidak,AI hanya disebut sekilas (satu bagian tentang etika) dalam liputan penerimaan mahasiswa baru.
+KOR-3002,POSITIF,P3,tidak,"Pengembangan dan uji coba model pembelajaran AIDEL berbasis AI, disajikan mendukung."
+KOR-3026,NEGATIF,N1,tidak,Peringatan bahwa penggunaan AI harian berkaitan dengan turunnya skor dan dangkalnya pemahaman mahasiswa.
+KOR-3036,NEGATIF,N1,tidak,Bahaya ketergantungan pelajar pada AI sebagai tempat curhat; separuh isi tentang media sosial secara umum.
+KOR-3039,POSITIF,P1,tidak,"Ajakan Khofifah agar santri menguasai AI; dukungan mendominasi, disertai pesan verifikasi."
+KOR-3048,POSITIF,P4,tidak,Tutorial membuat media pembelajaran interaktif dengan Canva AI.
+KOR-3077,NETRAL,T2,ya,"AI hanya sebagian isi; topik utamanya kritik sistem pendidikan. Bagian AI memuat manfaat dan risiko (akurasi, kesenjangan) secara seimbang."
+KOR-3100,POSITIF,P1,tidak,"Pengimbasan Gemini Academy antarguru, disajikan mendukung; etika disebut singkat."
+KOR-3102,NEGATIF,N1,ya,"Judul dan kutipan menekankan pencegahan ketergantungan AI, meskipun kegiatannya pelatihan pemanfaatan AI."
+KOR-3103,POSITIF,P3,tidak,"Inovasi aplikasi AI NovaSight bagi siswa tunanetra, disajikan mendukung."
+KOR-3112,NETRAL,T1,tidak,Data penggunaan AI dan rekomendasi kebijakan kampus dilaporkan; risiko menjadi alasan pengaturan tanpa sikap dominan.
+KOR-3132,POSITIF,P1,tidak,"Diseminasi pemanfaatan Gemini AI antarguru madrasah, disajikan mendukung."
+KOR-3150,NEGATIF,N2,tidak,Pengetatan ujian Korea Selatan untuk mencegah kecurangan berbasis AI.
+KOR-3151,POSITIF,P1,tidak,Fokus utama adalah pelatihan nasional bagi guru untuk meningkatkan kompetensi pemanfaatan Gemini AI dalam penyusunan modul ajar.
+KOR-3155,POSITIF,P1,tidak,"Webinar pemanfaatan AI bagi tenaga kependidikan madrasah, disajikan sebagai wujud adaptasi."
+KOR-3156,POSITIF,P1,tidak,Webinar bagi guru madrasah untuk meningkatkan literasi dan pemanfaatan AI.
+KOR-3176,NETRAL,T3,tidak,"Liputan konferensi; separuh isi tentang inklusi kampus. Bagian AI hanya menyampaikan perlunya kerangka etis, tanpa sikap dominan."
+KOR-3185,NEGATIF,N2,tidak,Upaya besar Korea Selatan mencegah kecurangan ujian dengan AI menjadi inti.
+KOR-3187,NETRAL,T2,ya,Hasil riset menampilkan manfaat AI sebagai alat bantu sekaligus kekhawatiran siswa dan sikap hati-hati secara berimbang.
+KOR-3206,POSITIF,P4,ya,Panduan rinci memakai Mode Belajar ChatGPT untuk matematika; risiko menyalin jawaban dibahas di satu bagian akhir.
+KOR-3208,NEGATIF,N1,ya,"Ragu N1/T2: opini mengakui manfaat AI, tetapi lebih banyak membahas melemahnya berpikir kritis dan ketergantungan tanpa bimbingan."
+KOR-3315,POSITIF,P1,tidak,AI sebagai mata kuliah wajib di Binus disajikan sebagai langkah penting; sebagian isi membahas teknologi pendidikan secara umum.
+KOR-3339,POSITIF,P2,tidak,"Kisah guru memanfaatkan AI untuk melatih berpikir kritis siswa, disajikan mendukung."
+KOR-3340,POSITIF,P2,tidak,Guru memakai foto AI untuk memotivasi murid dan disambut positif; bagian akhir berupa promosi aplikasi foto AI.
+KOR-3347,POSITIF,P3,tidak,Fokus artikel adalah dukungan terhadap pembukaan Fakultas AI di UPH dan pengembangan ekosistem pendidikan AI. Kutipan dominan menyambut baik adopsi dan pengembangan AI.
+KOR-3349,NETRAL,T2,ya,"Ragu T2/N4: AI didorong untuk diadopsi kampus, tetapi keterbatasan etis dan risiko plagiarisme juga ditekankan. Teks terpotong."
+KOR-3352,NETRAL,T2,ya,Judul dan isi menyebut AI pedang bermata dua; peluang karier dan risiko kecanduan dibahas sebanding.
+KOR-3354,POSITIF,P1,ya,Artikel mendukung rencana memasukkan AI ke kurikulum dan menekankan pentingnya pembekalan serta kesiapan guru. Kekhawatiran dan kebutuhan berpikir kritis disampaikan sebagai syarat penerapan.
+KOR-3362,POSITIF,P1,tidak,Pengumuman workshop AI bagi guru dengan penekanan pada manfaatnya.
+KOR-3364,POSITIF,P3,tidak,Sekolah digital dan AI disajikan sebagai langkah progresif daerah; sebagian besar isi tentang ekosistem Google.
+KOR-3368,POSITIF,P3,ya,Peluncuran akses gratis Perplexity Pro bagi mahasiswa disajikan menguntungkan; kekhawatiran integritas akademik disebut sekilas.
+KOR-3371,POSITIF,P3,ya,Pengenalan fitur Study Mode untuk membantu berpikir; kekhawatiran ketergantungan disebut sebagai latar peluncuran.
+KOR-3383,POSITIF,P3,tidak,"Peluncuran kampus berbasis AI disajikan mendukung; mayoritas isi tentang pembangunan fisik dan properti, AI hanya sebagian kecil."
+KOR-3395,NEGATIF,N2,ya,Ciri skripsi hasil salin-tempel AI dan ancaman plagiasi mendominasi; AI sebagai asisten hanya di penutup.
+KOR-3414,NEGATIF,N4,tidak,"Esai tentang korban morphing AI; topiknya kekerasan digital, hampir tidak membahas AI dalam pendidikan. Perlu ditinjau relevansinya."
+KOR-3415,NETRAL,T3,tidak,Profil skripsi terbaik tentang chatbot forensik; AI bukan dibahas sebagai alat pendidikan. Perlu ditinjau relevansinya.
+KOR-3441,POSITIF,P2,ya,Pesan dominan mendorong pelajar dan guru memanfaatkan AI; peringatan soal malas berpikir dan etika sebagai pendamping.
+KOR-3458,NETRAL,T3,tidak,"Ajakan mengisi survei literasi AI mahasiswa, tanpa penilaian terhadap AI."
+KOR-3460,NEGATIF,N3,tidak,Artikel menonjolkan pembatasan perangkat di kelas dan ujian untuk mengurangi ketergantungan pada AI serta menjaga kemampuan berpikir mandiri.
+KOR-3468,POSITIF,P1,ya,Pendidikan etika AI di SD disajikan sebagai fondasi yang baik; risiko plagiarisme dan daya kritis menjadi alasan pembekalan.
+KOR-3478,POSITIF,P1,tidak,Promosi bootcamp penyusunan proposal dengan AI; teks bersifat iklan.
+KOR-3499,POSITIF,P1,ya,"Kegiatan utamanya berupa sesi edukasi/literasi penggunaan GenAI secara bertanggung jawab. Risiko AI dibahas, tetapi diarahkan sebagai materi pembekalan agar AI dapat dimanfaatkan secara tepat."
+KOR-3516,POSITIF,P1,ya,Festival film sains bertema AI mendorong literasi AI pelajar; tantangan data dan lingkungan disebut sebagian kecil.
+KOR-3520,POSITIF,P1,tidak,Sertifikasi Gemini dan Google bagi seluruh pendidik disajikan sebagai capaian positif.
+KOR-3536,NETRAL,T3,tidak,"AI bukan objek penilaian utama; fokusnya kesejahteraan guru di tengah tuntutan mengajarkan AI. Kritik diarahkan ke sistem, bukan ke AI."
+KOR-3560,NEGATIF,N4,tidak,Peringatan kepada pelajar tentang konten manipulatif AI; sebagian isi membahas etika media sosial secara umum.
+KOR-3590,POSITIF,P3,tidak,"Pembentukan Xinwei AI Institute dan platform AI pendidikan, disajikan mendukung."
+KOR-3592,POSITIF,P2,tidak,"Kisah mahasiswi yang terbantu ChatGPT dalam belajar, disajikan menguntungkan."
+KOR-3611,NEGATIF,N2,tidak,Kecurangan ujian nasional akuntan dengan AI menjadi inti berita.
+KOR-3613,POSITIF,P3,tidak,"Peluncuran platform belajar AI gratis oleh mahasiswa Indonesia, disajikan mendukung; sebagian isi tentang UMKM."

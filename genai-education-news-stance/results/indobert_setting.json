@@ -1,0 +1,18 @@
+{
+ "checkpoint": "indobenchmark/indobert-base-p1",
+ "max_len": 512,
+ "batch_efektif": 16,
+ "epochs": 3,
+ "lr_grid": [
+  2e-05,
+  3e-05,
+  5e-05
+ ],
+ "cv_macro_f1": {
+  "2e-05": 0.6126216566619301,
+  "3e-05": 0.6169596530974426,
+  "5e-05": 0.6129405072670031
+ },
+ "lr_terpilih": 3e-05,
+ "transformers": "5.24.1"
+}

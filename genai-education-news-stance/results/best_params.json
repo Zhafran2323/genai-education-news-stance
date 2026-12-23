@@ -1,0 +1,15 @@
+{
+ "SVM": {
+  "clf__C": "10",
+  "clf__class_weight": "balanced",
+  "tfidf__ngram_range": "(1, 1)"
+ },
+ "NaiveBayes": {
+  "tfidf__ngram_range": "(1, 2)"
+ },
+ "LogReg": {
+  "clf__C": "1",
+  "clf__class_weight": "balanced",
+  "tfidf__ngram_range": "(1, 2)"
+ }
+}

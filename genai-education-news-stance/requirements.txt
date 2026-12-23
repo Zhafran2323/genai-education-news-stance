@@ -1,0 +1,10 @@
+pandas
+numpy
+openpyxl
+scikit-learn==1.6.1
+PySastrawi
+torch
+transformers==5.24.1
+accelerate
+bitsandbytes
+huggingface_hub
